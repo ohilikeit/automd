@@ -1,0 +1,27 @@
+[
+  {
+    "file": "image_1.png",
+    "figure": 2,
+    "url": "https://assets.claude.com/1854a7cdf704029e3842cf18a2671aecbbcc526c.png"
+  },
+  {
+    "file": "image_2.png",
+    "figure": 5,
+    "url": "https://assets.claude.com/f0adbd08c52179817e7a6f898a8d739b567a275a.png"
+  },
+  {
+    "file": "image_3.png",
+    "figure": 7,
+    "url": "https://assets.claude.com/f67bfe61c0735970e454b8b16f81c90e69232809.png"
+  },
+  {
+    "file": "image_4.png",
+    "figure": 8,
+    "url": "https://assets.claude.com/a23640880fb4dd891511800e48c19df46da51e27.png"
+  },
+  {
+    "file": "image_5.png",
+    "figure": 9,
+    "url": "https://assets.claude.com/3149e41bd11de85b4f996e04f091e51f9d67f8e3.png"
+  }
+]
