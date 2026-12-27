@@ -1,3 +1,5 @@
 .omc/
 data/pdf/
 .gstack/
+_workspace/*
+.omx/*
